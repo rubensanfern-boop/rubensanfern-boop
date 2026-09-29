@@ -48,6 +48,11 @@ Always up to learn some new technologie!
 🔵 S.O.L.I.D
 🔵 O.R.M
 
+## 🤖 AI & Development Tools:
+🔵 Google Antigravity
+🔵 Google NotebookLM
+🔵 Google Stitch
+
 ## 📊 Statistics:
 
 ![Ruben GitHub Stats](https://github-readme-stats.vercel.app/api?username=rubensanfern-boop&show_icons=true&theme=tokyonight)
@@ -56,7 +61,6 @@ Always up to learn some new technologie!
 ## 📫Ways of contacting me:
 🔵Email: rubensanfern@gmail.com
 🔵LinkedIn: https://www.linkedin.com/in/ruben-santos-8222883a7/
-
 
 
 
