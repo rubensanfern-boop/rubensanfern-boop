@@ -3,9 +3,6 @@ I'm currently developing my skills as a Full-Stack Developer through the Conquer
 I enjoy building useful tools, intuitive interfaces and projects that solve real-world problems.
 Always up to learn some new technologie!
 
-### In what i'm working on?:
-🔵Professional Text Editor called > Super Editor.
-
 ## 💻 Technologies I've been working with
 
 ### 🐍 Programming Languages
