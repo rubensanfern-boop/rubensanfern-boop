@@ -8,6 +8,7 @@ Always up to learn some new technologie!
 ### 🐍 Programming Languages
 🔵 Python
 🔵 SQL
+🔵 HTML
 
 ### 🛠️ Tools & Version Control
 🔵 Git & GitHub
