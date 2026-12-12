@@ -9,6 +9,8 @@ Always up to learn some new technologie!
 🔵 Python
 🔵 SQL
 🔵 HTML
+🔵 CSS
+🔵 SASS
 
 ### 🛠️ Tools & Version Control
 🔵 Git & GitHub
